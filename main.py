@@ -6,7 +6,7 @@ stdout when /output is not available (local runs).
 import os
 
 RECIPE = (
-    "80g coarse coffee + 640g cold water (1:8) in a jar, stir, steep 16h "
+    "80g coarse coffee + 640g cold water (1:8), stir, steep 16h "
     "at room temp, filter twice. Dilute 1:1 over ice. Secret: bloom with "
     "100g hot water first; it kills the bitterness."
 )
